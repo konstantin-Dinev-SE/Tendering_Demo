@@ -2,6 +2,12 @@
 
 EU and Bulgarian public procurement platform — search, track, and respond to tenders from a single interface.
 
+## 🚀 Live Demo
+
+**[https://tendering-demo.vercel.app/](https://tendering-demo.vercel.app/)**
+
+Open the link in any browser — no login required to browse tenders. To use Bulgarian procurement features (CAIS-EOP) a Qualified Electronic Signature (QES) is needed.
+
 ## What it does
 
 Companies operating in Southeast Europe deal with two separate procurement systems that speak different formats and require different authentication. This platform unifies them:
